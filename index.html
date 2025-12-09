@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -11,114 +12,121 @@
 
     <!-- Icons -->
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
-
-    
 </head>
 
 <body>
 
-<div class="container">
+    <div class="container">
 
-    <!-- SEARCH BAR -->
-    <div class="mb-3">
-        <input type="text" class="glass p-3 txt-clr" id="search" placeholder="Search...">
-        <hr>
-    </div>
+        <!-- SEARCH BAR -->
+        <div class="mb-3">
+            <input type="text" class="glass p-3 txt-clr" id="search" placeholder="Search...">
+            <hr>
+        </div>
 
-    <div class="row g-4">
+        <div class="row g-4">
 
-        <!-- LEFT MAIN CARD -->
-        <div class="col-lg-6 d-flex justify-content-end txt-clr">
-            <div class="glass weather-card text-center">
-                <i class="fa-solid fa-cloud-bolt fa-3x mb-3"></i>
-                <h1 class="fw-bold">28°C</h1>
-                <h5>Kochi, India</h5>
-                <p>Thunderstorm</p>
+            <!-- LEFT MAIN CARD -->
+            <div class="col-lg-6 d-flex justify-content-end txt-clr">
+                <div class="glass weather-card text-center">
+                    <i class="fa-solid fa-cloud-bolt fa-3x mb-3"></i>
+                    <h1 class="fw-bold">28°C</h1>
+                    <h5>Kochi, India</h5>
+                    <p>Thunderstorm</p>
 
-                <hr style="border-color: rgba(255, 255, 255, 0.559);">
+                    <hr style="border-color: rgba(255, 255, 255, 0.559);">
 
-                <div class="mt-3">
-                    <p><strong>Wind Speed:</strong> 25 km/h</p>
-                    <p><strong>Humidity:</strong> 85%</p>
+                    <div class="mt-3">
+                        <p><strong>Wind Speed:</strong> 25 km/h</p>
+                        <p><strong>Humidity:</strong> 85%</p>
+                    </div>
                 </div>
             </div>
-        </div> 
 
-        <!-- RIGHT SIDE CITY CARDS -->
-        <div class="col-lg-6 txt-clr d-flex flex-column align-items-lg-start align-items-center">
+            <!-- RIGHT SIDE CITY CARDS -->
+            <div class="col-lg-6 txt-clr d-flex flex-column align-items-lg-start align-items-center">
 
-            <div class="glass city-card d-flex justify-content-between align-items-center">
-                <span>London, UK | Cloudy</span>
-                <i class="fa-solid fa-cloud"></i>
+                <div class="glass city-card d-flex justify-content-between align-items-center">
+                    <span>London, UK | Cloudy</span>
+                    <i class="fa-solid fa-cloud"></i>
+                </div>
+
+                <div class="glass city-card d-flex justify-content-between align-items-center">
+                    <span>New York, USA | Rain</span>
+                    <i class="fa-solid fa-cloud-rain"></i>
+                </div>
+
+                <div class="glass city-card d-flex justify-content-between align-items-center">
+                    <span>Dubai, UAE | Sunny </span>
+                    <i class="fa-solid fa-sun"></i>
+                </div>
+                <div class="glass city-card d-flex justify-content-between align-items-center">
+                    <span>Tokyo, Japan | Windy </span>
+                    <i class="fa-solid fa-wind"></i>
+                </div>
             </div>
 
-            <div class="glass city-card d-flex justify-content-between align-items-center">
-                <span>New York, USA | Rain</span>
-                <i class="fa-solid fa-cloud-rain"></i>
+            <!-- </div> -->
+
+            <!-- WEEKLY FORECAST (WRAPS ON MOBILE) -->
+            <div class="d-flex mt-4 flex-wrap justify-content-center txt-clr">
+
+                <div class="glass forecast-box">
+                    <div class="forecast-icon"><i class="fa-solid fa-sun"></i></div>
+                    <small>Mon</small>
+                    <p>18°/20°</p>
+                </div>
+
+                <div class="glass forecast-box">
+                    <div class="forecast-icon"><i class="fa-solid fa-cloud"></i></div>
+                    <small>Tue</small>
+                    <p>15°/20°</p>
+                </div>
+
+                <div class="glass forecast-box">
+                    <div class="forecast-icon">
+                        <i class="fa-solid fa-cloud-bolt"></i>
+                    </div>
+                    <small>Wed</small>
+                    <p>28°/20°</p>
+                </div>
+
+                <div class="glass forecast-box">
+                    <div class="forecast-icon">
+                        <i class="fa-solid fa-cloud-sun"></i>
+                    </div>
+                    <small>Thu</small>
+                    <p>28°/20°</p>
+                </div>
+
+                <div class="glass forecast-box">
+                    <div class="forecast-icon">
+                        <i class="fa-solid fa-bolt"></i>
+                    </div>
+                    <small>Fri</small>
+                    <p>16°/20°</p>
+                </div>
+
+                <div class="glass forecast-box">
+                    <div class="forecast-icon">
+                        <i class="fa-solid fa-cloud-showers-heavy"></i>
+                    </div>
+                    <small>Sat</small>
+                    <p>28°/20°</p>
+                </div>
+
+                <div class="glass forecast-box">
+                    <div class="forecast-icon">
+                        <i class="fa-solid fa-cloud"></i>
+                    </div>
+                    <small>Sun</small>
+                    <p>28°/20°</p>
+                </div>
+
             </div>
 
-            <div class="glass city-card d-flex justify-content-between align-items-center">
-                <span>Dubai, UAE | Sunny </span>
-                <i class="fa-solid fa-sun"></i>
-            </div>
-            <div class="glass city-card d-flex justify-content-between align-items-center">
-    <span>Tokyo, Japan | Windy </span>
-    <i class="fa-solid fa-wind"></i>
-</div>
-
-
-        </div> 
-
-    <!-- </div> -->
-
-    <!-- WEEKLY FORECAST (WRAPS ON MOBILE) -->
-     <div class="d-flex mt-4 flex-wrap justify-content-center txt-clr">
-
-        <div class="glass forecast-box">
-            <div class="forecast-icon"><i class="fa-solid fa-sun"></i></div>
-            <small>Mon</small>
-            <p>18°/20°</p>
         </div>
-
-        <div class="glass forecast-box">
-            <div class="forecast-icon"><i class="fa-solid fa-cloud"></i></div>
-            <small>Tue</small>
-            <p>15°/20°</p>
-        </div>
-
-        <div class="glass forecast-box">
-            <div class="forecast-icon"><i class="fa-solid fa-cloud-bolt"></i></div>
-            <small>Wed</small>
-            <p>28°/20°</p>
-        </div>
-
-        <div class="glass forecast-box">
-            <div class="forecast-icon"><i class="fa-solid fa-cloud-sun"></i></div>
-            <small>Thu</small>
-            <p>28°/20°</p>
-        </div>
-
-        <div class="glass forecast-box">
-            <div class="forecast-icon"><i class="fa-solid fa-bolt"></i></div>
-            <small>Fri</small>
-            <p>16°/20°</p>
-        </div>
-
-        <div class="glass forecast-box">
-            <div class="forecast-icon"><i class="fa-solid fa-cloud-showers-heavy"></i></div>
-            <small>Sat</small>
-            <p>28°/20°</p>
-        </div>
-
-        <div class="glass forecast-box">
-            <div class="forecast-icon"><i class="fa-solid fa-cloud"></i></div>
-            <small>Sun</small>
-            <p>28°/20°</p>
-        </div>
-
-    </div>
-
-</div>
-<script src="script.js"></script>
+        <script src="script.js"></script>
 </body>
+
 </html>

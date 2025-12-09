@@ -6,7 +6,7 @@ body {
     /* CENTER EVERYTHING */
     display: flex;
     justify-content: center;
-    align-items: center;  
+    align-items: center;
 }
 
 .container {
@@ -27,9 +27,25 @@ body {
     border: 1px solid rgba(255, 255, 255, 0.377);
 }
 
+.city-card {
+    background: rgba(255, 255, 255, 0.15);
+    border: none;
+    width: 100%;
+    padding: 18px 25px;
+    margin-bottom: 15px;
+    border-radius: 15px;
+    cursor: pointer;
+    color: #fff;
+}
+
+.city-card:focus {
+    outline: none;
+}
+
+
 #search {
-    width: 800px; 
- max-width: 100%;
+   width: 800px;
+    max-width: 100%;
 }
 
 .txt-clr {
@@ -61,16 +77,19 @@ body {
 /* ------------------------- */
 
 @media(max-width: 992px) {
+
     .weather-card,
     .city-card {
         max-width: 100%;
+       
     }
 }
 
 @media(max-width: 768px) {
     #search {
-        width: 100% !important;
+        width: 100%;
         margin-top: 40px;
+        margin-bottom: -20px;
     }
 
     .forecast-box {
